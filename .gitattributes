@@ -1,0 +1,4 @@
+# Giữ xuống dòng LF trong repo (script .sh chạy trong container Linux)
+* text=auto eol=lf
+*.png binary
+*.svg text eol=lf

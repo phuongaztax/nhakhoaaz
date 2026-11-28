@@ -1,0 +1,13 @@
+{
+  "dialect": "postgres",
+  "url": "env(DATABASE_URL)",
+  "outFile": "src/database/db.types.ts",
+  "numericParser": "number",
+  "dateParser": "string",
+  "typeMapping": {
+    "int8": "number",
+    "timestamptz": "string",
+    "timestamp": "string"
+  },
+  "logLevel": "info"
+}

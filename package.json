@@ -1,0 +1,25 @@
+{
+  "name": "nhakhoa-az",
+  "private": true,
+  "description": "Hệ thống quản lý phòng khám nha khoa — Next.js (apps/web) + NestJS (apps/api) + PostgreSQL NhaKhoaAZ",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run build -w @nhakhoa/shared && concurrently -k -n shared,api,web -c gray,blue,green \"npm run dev -w @nhakhoa/shared\" \"npm run start:dev -w api\" \"npm run dev -w web\"",
+    "build": "npm run build -w @nhakhoa/shared && npm run build -w api && npm run build -w web",
+    "typecheck": "npm run build -w @nhakhoa/shared && npm run typecheck -w api && npm run typecheck -w web",
+    "lint": "npm run lint -w api && npm run lint -w web",
+    "test": "npm run build -w @nhakhoa/shared && npm run test -w api",
+    "test:e2e": "npm run build -w @nhakhoa/shared && npm run test:e2e -w api",
+    "db:codegen": "npm run db:codegen -w api",
+    "db:test:reset": "npm run db:test:reset -w api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

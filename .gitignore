@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+coverage/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Claude Code (cấu hình cá nhân, không commit)
+.claude/settings.local.json
+CLAUDE.local.md
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Ảnh scan hồ sơ bệnh nhân (UC10) — dữ liệu cá nhân, không commit
+uploads/
+uploads-test/

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1520" height="1300" viewBox="0 0 1520 1300" font-family="Segoe UI, Arial, sans-serif">
+<defs>
+<marker id="open" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="11" markerHeight="11" orient="auto-start-reverse">
+<path d="M1,1 L11,6 L1,11" fill="none" stroke="#5b5b66" stroke-width="1.4"/></marker>
+<style>
+.uc{fill:#fff7e6;stroke:#b9770e;stroke-width:1.4}
+.uct{font-size:12.5px;fill:#1f1f24}
+.pkg{fill:#f6f8fb;stroke:#9aa7b8;stroke-width:1.2}
+.pkgt{font-size:13px;font-weight:600;fill:#41506a}
+.as{stroke:#33334a;stroke-width:1.1}
+.dep{stroke:#5b5b66;stroke-width:1.2;stroke-dasharray:6 4;fill:none}
+.dept{font-size:11px;fill:#5b5b66;font-style:italic}
+.act{stroke:#1f1f24;stroke-width:1.8;fill:none}
+.actt{font-size:14px;font-weight:600;fill:#1f1f24}
+.note{fill:#fffde7;stroke:#a89c4a;stroke-width:1.1}
+.notet{font-size:11.5px;fill:#3a3a2a}
+</style></defs>
+<rect width="1520" height="1300" fill="#ffffff"/>
+<rect x="172" y="118" width="1143" height="1125" fill="none" stroke="#2c3e50" stroke-width="2"/>
+<text x="190" y="144" font-size="16" font-weight="700" fill="#2c3e50">Hệ thống quản lý phòng khám nha khoa</text>
+<rect class="pkg" x="192" y="160" width="570" height="345" rx="8"/>
+<text class="pkgt" x="204" y="180">Lịch hẹn</text>
+<rect class="pkg" x="192" y="525" width="570" height="260" rx="8"/>
+<text class="pkgt" x="204" y="545">Bệnh nhân &amp; tiếp đón</text>
+<rect class="pkg" x="192" y="820" width="570" height="400" rx="8"/>
+<text class="pkgt" x="204" y="840">Thanh toán</text>
+<rect class="pkg" x="785" y="160" width="510" height="380" rx="8"/>
+<text class="pkgt" x="797" y="180">Khám &amp; điều trị</text>
+<rect class="pkg" x="785" y="595" width="510" height="625" rx="8"/>
+<text class="pkgt" x="797" y="615">Quản trị &amp; báo cáo</text>
+<path class="note" d="M800,878 h196 l14,14 v198 h-210 z"/>
+<path d="M996,878 v14 h14" fill="none" stroke="#a89c4a"/>
+<text class="notet" x="810" y="900.0" font-weight="600">Báo cáo tháng (UC29):</text>
+<text class="notet" x="810" y="921.5">R1 Doanh thu theo bác sĩ</text>
+<text class="notet" x="810" y="943.0">R2 Ghế / khung giờ trống</text>
+<text class="notet" x="810" y="964.5">R3 BN quá 6 tháng chưa quay lại</text>
+<text class="notet" x="810" y="986.0">R4 Việc hay bị hủy &amp; lý do</text>
+<text class="notet" x="810" y="1007.5">R5 Công nợ theo bệnh nhân</text>
+<text class="notet" x="810" y="1029.0">R6 Liệu trình đang dở</text>
+<text class="notet" x="810" y="1050.5">R7 Thuốc / vật tư sắp hết</text>
+<text class="notet" x="810" y="1072.0">R8 Doanh thu so tháng trước (%)</text>
+<line class="dep" x1="1010" y1="978" x2="1080.5" y2="989.9" stroke-dasharray="3 3"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="215.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="295.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="375.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="465.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="580.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="660.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="740.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="900.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="1000.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="1090.0"/>
+<line class="as" x1="95.0" y1="546.0" x2="252.0" y2="1180.0"/>
+<line class="as" x1="95.0" y1="996.0" x2="252.0" y2="465.0"/>
+<line class="as" x1="95.0" y1="996.0" x2="252.0" y2="1000.0"/>
+<line class="as" x1="1420.0" y1="316.0" x2="1278.0" y2="215.0"/>
+<line class="as" x1="1420.0" y1="316.0" x2="1278.0" y2="330.0"/>
+<line class="as" x1="1420.0" y1="316.0" x2="1278.0" y2="450.0"/>
+<line class="as" x1="1420.0" y1="1136.0" x2="1278.0" y2="665.0"/>
+<line class="as" x1="1420.0" y1="1136.0" x2="1278.0" y2="750.0"/>
+<line class="as" x1="1420.0" y1="1136.0" x2="1278.0" y2="835.0"/>
+<line class="as" x1="1420.0" y1="1136.0" x2="1278.0" y2="920.0"/>
+<line class="as" x1="1420.0" y1="1136.0" x2="1278.0" y2="1005.0"/>
+<line class="as" x1="1420.0" y1="1136.0" x2="1278.0" y2="1090.0"/>
+<line class="as" x1="1420.0" y1="1136.0" x2="468.0" y2="1090.0"/>
+<line class="as" x1="612.0" y1="88.0" x2="612.0" y2="188.0"/>
+<line class="dep" x1="444.6" y1="448.2" x2="527.4" y2="431.8" marker-end="url(#open)"/>
+<rect x="460.0" y="419.0" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="486.0" y="430.0" text-anchor="middle">«include»</text>
+<line class="dep" x1="451.2" y1="389.5" x2="520.8" y2="400.5" marker-end="url(#open)"/>
+<rect x="460.0" y="374.0" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="486.0" y="385.0" text-anchor="middle">«include»</text>
+<line class="dep" x1="405.7" y1="489.5" x2="566.3" y2="575.5" marker-end="url(#open)"/>
+<rect x="460.0" y="524.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="486.0" y="535.5" text-anchor="middle">«include»</text>
+<line class="dep" x1="438.2" y1="641.4" x2="533.8" y2="618.6" marker-end="url(#open)"/>
+<rect x="460.0" y="622.0" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="486.0" y="633.0" text-anchor="middle">«include»</text>
+<line class="dep" x1="1116.1" y1="306.6" x2="958.9" y2="238.4" marker-end="url(#open)"/>
+<rect x="1011.5" y="264.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="1037.5" y="275.5" text-anchor="middle">«include»</text>
+<line class="dep" x1="465.1" y1="893.7" x2="506.9" y2="891.3" marker-end="url(#open)"/>
+<rect x="460.0" y="871.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="486.0" y="882.5" text-anchor="middle">«include»</text>
+<line class="dep" x1="504.0" y1="215.0" x2="468.0" y2="215.0" marker-end="url(#open)"/>
+<rect x="460.0" y="194.0" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="486.0" y="205.0" text-anchor="middle">«extend»</text>
+<line class="dep" x1="542.5" y1="954.3" x2="429.5" y2="920.7" marker-end="url(#open)"/>
+<rect x="460.0" y="929.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="486.0" y="940.5" text-anchor="middle">«extend»</text>
+<line class="dep" x1="994.3" y1="300.2" x2="1080.7" y2="314.8" marker-end="url(#open)"/>
+<rect x="1011.5" y="286.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="1037.5" y="297.5" text-anchor="middle">«extend»</text>
+<line class="dep" x1="1006.0" y1="345.5" x2="1069.0" y2="339.5" marker-end="url(#open)"/>
+<rect x="1011.5" y="321.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="1037.5" y="332.5" text-anchor="middle">«extend»</text>
+<line class="dep" x1="966.8" y1="402.9" x2="1108.2" y2="352.1" marker-end="url(#open)"/>
+<rect x="1011.5" y="369.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="1037.5" y="380.5" text-anchor="middle">«extend»</text>
+<line class="dep" x1="945.2" y1="469.9" x2="1129.8" y2="355.1" marker-end="url(#open)"/>
+<rect x="1011.5" y="404.5" width="52" height="14" fill="#ffffff" opacity="0.85"/>
+<text class="dept" x="1037.5" y="415.5" text-anchor="middle">«extend»</text>
+<ellipse class="uc" cx="360" cy="215" rx="108" ry="27"/>
+<text class="uct" x="360" y="219" text-anchor="middle">UC05 Nhắc lịch hẹn</text>
+<ellipse class="uc" cx="612" cy="215" rx="108" ry="27"/>
+<text class="uct" x="612" y="219" text-anchor="middle">UC06 Gửi tin nhắn nhắc lịch</text>
+<ellipse class="uc" cx="360" cy="295" rx="108" ry="27"/>
+<text class="uct" x="360" y="299" text-anchor="middle">UC04 Hủy lịch hẹn</text>
+<ellipse class="uc" cx="360" cy="375" rx="108" ry="27"/>
+<text class="uct" x="360" y="379" text-anchor="middle">UC03 Đổi lịch hẹn</text>
+<ellipse class="uc" cx="612" cy="415" rx="108" ry="27"/>
+<text class="uct" x="612" y="419" text-anchor="middle">UC01 Tìm khung trống</text>
+<ellipse class="uc" cx="360" cy="465" rx="108" ry="27"/>
+<text class="uct" x="360" y="469" text-anchor="middle">UC02 Đặt lịch hẹn</text>
+<ellipse class="uc" cx="612" cy="600" rx="108" ry="27"/>
+<text class="uct" x="612" y="596" text-anchor="middle">UC07 Tra cứu bệnh nhân</text>
+<text class="uct" x="612" y="612" text-anchor="middle">theo số điện thoại</text>
+<ellipse class="uc" cx="360" cy="580" rx="108" ry="27"/>
+<text class="uct" x="360" y="576" text-anchor="middle">UC08 Đăng ký / cập nhật</text>
+<text class="uct" x="360" y="592" text-anchor="middle">hồ sơ bệnh nhân</text>
+<ellipse class="uc" cx="360" cy="660" rx="108" ry="27"/>
+<text class="uct" x="360" y="664" text-anchor="middle">UC09 Tiếp đón bệnh nhân</text>
+<ellipse class="uc" cx="360" cy="740" rx="108" ry="27"/>
+<text class="uct" x="360" y="744" text-anchor="middle">UC10 Số hóa hồ sơ giấy cũ</text>
+<ellipse class="uc" cx="612" cy="885" rx="108" ry="27"/>
+<text class="uct" x="612" y="889" text-anchor="middle">UC20 Tra giá dịch vụ</text>
+<ellipse class="uc" cx="360" cy="900" rx="108" ry="27"/>
+<text class="uct" x="360" y="904" text-anchor="middle">UC19 Lập hóa đơn</text>
+<ellipse class="uc" cx="612" cy="975" rx="108" ry="27"/>
+<text class="uct" x="612" y="979" text-anchor="middle">UC21 Áp dụng giảm giá</text>
+<ellipse class="uc" cx="360" cy="1000" rx="108" ry="27"/>
+<text class="uct" x="360" y="996" text-anchor="middle">UC22 Thu tiền</text>
+<text class="uct" x="360" y="1012" text-anchor="middle">(tiền mặt / chuyển khoản)</text>
+<ellipse class="uc" cx="360" cy="1090" rx="108" ry="27"/>
+<text class="uct" x="360" y="1094" text-anchor="middle">UC23 Tra cứu công nợ</text>
+<ellipse class="uc" cx="360" cy="1180" rx="108" ry="27"/>
+<text class="uct" x="360" y="1184" text-anchor="middle">UC24 Đối soát tiền cuối ngày</text>
+<ellipse class="uc" cx="1170" cy="215" rx="108" ry="27"/>
+<text class="uct" x="1170" y="219" text-anchor="middle">UC11 Xem lịch sử điều trị</text>
+<ellipse class="uc" cx="1170" cy="330" rx="108" ry="27"/>
+<text class="uct" x="1170" y="334" text-anchor="middle">UC12 Lập phiếu điều trị</text>
+<ellipse class="uc" cx="1170" cy="450" rx="108" ry="27"/>
+<text class="uct" x="1170" y="446" text-anchor="middle">UC18 Sửa phiếu điều trị</text>
+<text class="uct" x="1170" y="462" text-anchor="middle">(lưu vết người sửa)</text>
+<ellipse class="uc" cx="905" cy="215" rx="108" ry="27"/>
+<text class="uct" x="905" y="219" text-anchor="middle">UC13 Ghi dịch vụ theo răng</text>
+<ellipse class="uc" cx="905" cy="285" rx="108" ry="27"/>
+<text class="uct" x="905" y="289" text-anchor="middle">UC14 Kê đơn thuốc</text>
+<ellipse class="uc" cx="905" cy="355" rx="108" ry="27"/>
+<text class="uct" x="905" y="359" text-anchor="middle">UC15 Gắn vào liệu trình</text>
+<ellipse class="uc" cx="905" cy="425" rx="108" ry="27"/>
+<text class="uct" x="905" y="429" text-anchor="middle">UC16 Ghi vật tư sử dụng</text>
+<ellipse class="uc" cx="905" cy="495" rx="108" ry="27"/>
+<text class="uct" x="905" y="499" text-anchor="middle">UC17 Hẹn buổi tái khám</text>
+<ellipse class="uc" cx="1170" cy="665" rx="108" ry="27"/>
+<text class="uct" x="1170" y="669" text-anchor="middle">UC25 Xếp ca trực</text>
+<ellipse class="uc" cx="1170" cy="750" rx="108" ry="27"/>
+<text class="uct" x="1170" y="754" text-anchor="middle">UC26 Quản lý bảng giá</text>
+<ellipse class="uc" cx="1170" cy="835" rx="108" ry="27"/>
+<text class="uct" x="1170" y="831" text-anchor="middle">UC27 Quản lý kho</text>
+<text class="uct" x="1170" y="847" text-anchor="middle">thuốc &amp; vật tư</text>
+<ellipse class="uc" cx="1170" cy="920" rx="108" ry="27"/>
+<text class="uct" x="1170" y="916" text-anchor="middle">UC28 Nhận cảnh báo</text>
+<text class="uct" x="1170" y="932" text-anchor="middle">tồn kho dưới ngưỡng</text>
+<ellipse class="uc" cx="1170" cy="1005" rx="108" ry="27"/>
+<text class="uct" x="1170" y="1009" text-anchor="middle">UC29 Xem báo cáo thống kê</text>
+<ellipse class="uc" cx="1170" cy="1090" rx="108" ry="27"/>
+<text class="uct" x="1170" y="1086" text-anchor="middle">UC30 Quản lý nhân viên,</text>
+<text class="uct" x="1170" y="1102" text-anchor="middle">ghế, tài khoản</text>
+<circle class="act" cx="75" cy="508" r="12"/>
+<line class="act" x1="75" y1="520" x2="75" y2="560"/>
+<line class="act" x1="55" y1="534" x2="95" y2="534"/>
+<line class="act" x1="75" y1="560" x2="59" y2="586"/>
+<line class="act" x1="75" y1="560" x2="91" y2="586"/>
+<text class="actt" x="75" y="606" text-anchor="middle">Lễ tân</text>
+<circle class="act" cx="75" cy="958" r="12"/>
+<line class="act" x1="75" y1="970" x2="75" y2="1010"/>
+<line class="act" x1="55" y1="984" x2="95" y2="984"/>
+<line class="act" x1="75" y1="1010" x2="59" y2="1036"/>
+<line class="act" x1="75" y1="1010" x2="91" y2="1036"/>
+<text class="actt" x="75" y="1056" text-anchor="middle">Bệnh nhân</text>
+<circle class="act" cx="1440" cy="278" r="12"/>
+<line class="act" x1="1440" y1="290" x2="1440" y2="330"/>
+<line class="act" x1="1420" y1="304" x2="1460" y2="304"/>
+<line class="act" x1="1440" y1="330" x2="1424" y2="356"/>
+<line class="act" x1="1440" y1="330" x2="1456" y2="356"/>
+<text class="actt" x="1440" y="376" text-anchor="middle">Bác sĩ</text>
+<circle class="act" cx="1440" cy="1098" r="12"/>
+<line class="act" x1="1440" y1="1110" x2="1440" y2="1150"/>
+<line class="act" x1="1420" y1="1124" x2="1460" y2="1124"/>
+<line class="act" x1="1440" y1="1150" x2="1424" y2="1176"/>
+<line class="act" x1="1440" y1="1150" x2="1456" y2="1176"/>
+<text class="actt" x="1440" y="1196" text-anchor="middle">Quản lý</text>
+<rect x="532" y="14" width="160" height="74" rx="4" fill="#eef3f8" stroke="#2c3e50" stroke-width="1.5"/>
+<text class="actt" x="612" y="40" text-anchor="middle" font-size="12">«hệ thống ngoài»</text>
+<text class="actt" x="612" y="62" text-anchor="middle" font-size="14">Dịch vụ SMS</text>
+</svg>
