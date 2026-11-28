@@ -1,6 +1,5 @@
 import { randomBytes } from 'node:crypto';
-import { mkdir, rm, writeFile } from 'node:fs/promises';
-import path from 'node:path';
+import type { Readable } from 'node:stream';
 import {
   BadRequestException,
   Body,
@@ -44,6 +43,7 @@ import { type Db, KYSELY } from '../database/database.module.js';
 import { truyVanHoaDonTomTat } from '../hoa-don/truy-van.js';
 import { truyVanLieuTrinh } from '../kham/truy-van.js';
 import { truyVanLichHen } from '../lich-hen/truy-van.js';
+import { docAnh, luuAnh, xoaAnh } from './kho-anh.js';
 
 const COT_BENH_NHAN = [
   'id',
@@ -64,11 +64,6 @@ const COT_BENH_NHAN = [
   'created_at',
 ] as const;
 const coAnhScan = sql<boolean>`anh_scan_url is not null`.as('co_anh_scan');
-
-/** Thư mục lưu ảnh scan hồ sơ giấy (UC10) — nằm ngoài git, chỉ API đọc được */
-export function thuMucTaiLen(): string {
-  return path.resolve(process.env.THU_MUC_TAI_LEN ?? 'uploads', 'scan');
-}
 
 /** Nhận diện kiểu file theo vài byte đầu, không tin Content-Type trình duyệt gửi lên */
 function nhanDienFile(buf: Buffer): { duoi: string; mime: string } | null {
@@ -262,31 +257,27 @@ export class BenhNhanService {
       .executeTakeFirst();
     if (!cu) throw new NotFoundException('Không tìm thấy bệnh nhân');
 
-    const thuMuc = thuMucTaiLen();
-    await mkdir(thuMuc, { recursive: true });
     const ten = `bn${benhNhanId}-${Date.now()}-${randomBytes(4).toString('hex')}.${kieu.duoi}`;
-    await writeFile(path.join(thuMuc, ten), file.buffer);
+    const giaTri = await luuAnh(ten, file.buffer, kieu.mime);
     await this.db
       .updateTable('benh_nhan')
-      .set({ anh_scan_url: ten, so_hoa_tu_ho_so_giay: true, updated_at: sql`now()` })
+      .set({ anh_scan_url: giaTri, so_hoa_tu_ho_so_giay: true, updated_at: sql`now()` })
       .where('id', '=', benhNhanId)
       .execute();
-    if (cu.anh_scan_url) await rm(path.join(thuMuc, path.basename(cu.anh_scan_url)), { force: true });
+    if (cu.anh_scan_url) await xoaAnh(cu.anh_scan_url);
     return this.layMot(benhNhanId);
   }
 
-  async layAnhScan(benhNhanId: number): Promise<{ duongDan: string; mime: string }> {
+  async layAnhScan(benhNhanId: number): Promise<{ luong: Readable; mime: string }> {
     const bn = await this.db
       .selectFrom('benh_nhan')
       .select('anh_scan_url')
       .where('id', '=', benhNhanId)
       .executeTakeFirst();
     if (!bn?.anh_scan_url) throw new NotFoundException('Bệnh nhân chưa có ảnh scan');
-    const ten = path.basename(bn.anh_scan_url);
-    return {
-      duongDan: path.join(thuMucTaiLen(), ten),
-      mime: MIME_THEO_DUOI[ten.split('.').pop() ?? ''] ?? 'application/octet-stream',
-    };
+    const luong = await docAnh(bn.anh_scan_url);
+    if (!luong) throw new NotFoundException('Không tìm thấy file ảnh scan');
+    return { luong, mime: MIME_THEO_DUOI[bn.anh_scan_url.split('.').pop() ?? ''] ?? 'application/octet-stream' };
   }
 
   async sua(benhNhanId: number, input: BenhNhanSuaInput): Promise<BenhNhan> {
@@ -341,13 +332,12 @@ export class BenhNhanController {
 
   @Get(':id/anh-scan')
   async layAnhScan(@Param('id', { schema: id }) benhNhanId: number, @Res() res: Response): Promise<void> {
-    const { duongDan, mime } = await this.service.layAnhScan(benhNhanId);
+    const { luong, mime } = await this.service.layAnhScan(benhNhanId);
     res.setHeader('Content-Type', mime);
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Cache-Control', 'private, no-store');
-    res.sendFile(duongDan, (e) => {
-      if (e && !res.headersSent) res.status(404).json({ message: 'Không tìm thấy file ảnh scan' });
-    });
+    luong.on('error', () => (res.headersSent ? res.end() : res.status(404).json({ message: 'Không tìm thấy file ảnh scan' })));
+    luong.pipe(res);
   }
 
   @Get(':id')
