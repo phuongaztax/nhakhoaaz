@@ -37,7 +37,8 @@ kho + cảnh báo UC27–28 (`/kho`). SMS chưa có nhà cung cấp → lễ tâ
 - **Database:** PostgreSQL 17 (Docker, container `nhakhoa-postgres`), database `"NhaKhoaAZ"` — luôn để tên trong ngoặc kép.
   Bản cloud: **Neon** (PostgreSQL 18, `neondb`, Singapore) — API dev trỏ tới qua `DATABASE_URL`; test e2e vẫn sao chép từ Docker
   (`DATABASE_URL_LOCAL`). Kiểm thử `99_…` chỉ chạy local. Chi tiết: `docs/database.md` mục 7
-- **Hosting:** chỉ chạy local (chưa triển khai Internet)
+- **Hosting:** Vercel — web `nhakhoaaz` (https://nhakhoaaz.vercel.app) + API `nhakhoaaz-api`, region sin1; push `main` tự deploy.
+  API trên Vercel chạy qua `apps/api/api/index.mjs` (nạp `dist/`), ảnh scan ở Vercel Blob private. Chi tiết: ADR-003
 
 ## 3. Cấu trúc thư mục
 ```

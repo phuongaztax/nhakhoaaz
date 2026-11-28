@@ -10,6 +10,6 @@
 | [use-case.md](use-case.md) | Mọi người | 30 use case + giả định GĐ-01…18 ([sơ đồ](diagrams/use-case.svg)) |
 | [specs/dac-ta-tong-quan.md](specs/dac-ta-tong-quan.md) | Mọi người | Đặc tả gốc của phòng khám |
 | [../database/quyet-dinh.md](../database/quyet-dinh.md) | Lập trình viên | Quyết định dữ liệu QĐ-01…17 |
-| [decisions/](decisions/) | Lập trình viên | ADR-001 (kiến trúc web), ADR-002 (giai đoạn 2) |
+| [decisions/](decisions/) | Lập trình viên | ADR-001 (kiến trúc web), ADR-002 (giai đoạn 2), ADR-003 (triển khai Vercel + Neon) |
 
 Ngữ cảnh cho Claude Code: [../CLAUDE.md](../CLAUDE.md). Skill dùng lại: `.claude/skills/` (xem mục 7 trong hướng dẫn phát triển).

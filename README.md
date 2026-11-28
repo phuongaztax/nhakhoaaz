@@ -4,6 +4,9 @@ Lịch hẹn, tiếp đón, phiếu điều trị theo răng, hóa đơn – thu
 
 - **Web:** Next.js 16 (`apps/web`) · **API:** NestJS 12 (`apps/api`) · **Database:** PostgreSQL 17 `NhaKhoaAZ` (`database/`)
 
+**Bản online:** https://nhakhoaaz.vercel.app (Vercel + Neon, Singapore — xem `docs/decisions/ADR-003-trien-khai-vercel.md`).
+Push lên `main` là tự deploy.
+
 ## Chạy trên máy
 
 Yêu cầu: Node.js ≥ 22, Docker.
